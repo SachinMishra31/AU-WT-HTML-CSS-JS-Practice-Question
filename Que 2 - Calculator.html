@@ -1,0 +1,66 @@
+<!-- 2. Design a basic calculator using JavaScript that performs addition, 
+ subtraction, multiplication, and division. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+
+    <style>
+        .calc {
+            width: 220px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        input, button {
+            width: 90%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calc">
+        <h2>Calculator</h2>
+
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Subtract</button>
+        <button onclick="mul()">Multiply</button>
+        <button onclick="div()">Divide</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <script>
+        function add() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a + b);
+        }
+
+        function sub() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a - b);
+        }
+
+        function mul() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a * b);
+        }
+
+        function div() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a / b);
+        }
+    </script>
+
+</body>
+</html>

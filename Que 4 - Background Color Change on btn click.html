@@ -1,0 +1,48 @@
+<!-- 4. Create a webpage that changes its background color each time a button is clicked -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Background Color</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            transition: background 0.5s;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button onclick="changeColor()">Change Background Color</button>
+
+    <script>
+        function changeColor() {
+            // Generate random HEX color
+            const randomColor = "#" + Math.floor(Math.random()*16777215).toString(16);
+            
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>

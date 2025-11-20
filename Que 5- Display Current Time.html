@@ -1,0 +1,51 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            background: #f0f0f0;
+        }
+        #clock {
+            font-size: 40px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="clock">Loading time...</div>
+
+    <script>
+        function showTime() {
+            let time = new Date();
+            let hours = time.getHours();
+            let minutes = time.getMinutes();
+            let seconds = time.getSeconds();
+
+            // Add leading zeros
+            hours = (hours < 10 ? "0" : "") + hours;
+            minutes = (minutes < 10 ? "0" : "") + minutes;
+            seconds = (seconds < 10 ? "0" : "") + seconds;
+
+            document.getElementById("clock").innerText = 
+                hours + ":" + minutes + ":" + seconds;
+        }
+
+        // update every second
+        setInterval(showTime, 1000);
+
+        // initial call
+        showTime();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!-- 1. Create a simple registration form with fields for Name, Email, and Password, 
+        along with a Submit button -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+
+    <style>
+        .container {
+            width: 250px;
+            margin: 50px auto;
+        }
+
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            border: none;
+        }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Registration Form</h2>
+
+      <form id="regForm">
+        <input type="text" id="name" placeholder="Enter Name" required />
+        <input type="email" id="email" placeholder="Enter Email" required />
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter Password"
+          required
+        />
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <script>
+      document
+        .getElementById("regForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault(); // prevents actual page reload
+
+          let name = document.getElementById("name").value;
+          let email = document.getElementById("email").value;
+
+          alert(
+            "Registration Successful!\nName: " + name + "\nEmail: " + email
+          );
+        });
+    </script>
+  </body>
+</html>
